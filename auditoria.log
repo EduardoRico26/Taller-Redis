@@ -1,0 +1,6 @@
+MapBackedRecord{recordId=1784046492822-0, kvMap={eventType=TransferenciaCreada, eventId=evt-001, transferId=tr-987, amount=150000, from=cta-101, to=cta-202, createdAt=2026-07-14T11:28:13.071444700, currency=COP}}
+MapBackedRecord{recordId=1784047434415-0, kvMap={eventType=TransferenciaCreada, eventId=evt-001, transferId=tr-987, amount=150000, from=cta-101, to=cta-202, createdAt=2026-07-14T11:43:54.617576800, currency=COP}}
+MapBackedRecord{recordId=1784047436350-0, kvMap={eventType=TransferenciaCreada, eventId=evt-001, transferId=tr-987, amount=150000, from=cta-101, to=cta-202, createdAt=2026-07-14T11:43:56.509194700, currency=COP}}
+MapBackedRecord{recordId=1784047437221-0, kvMap={eventType=TransferenciaCreada, eventId=evt-001, transferId=tr-987, amount=150000, from=cta-101, to=cta-202, createdAt=2026-07-14T11:43:57.359490, currency=COP}}
+MapBackedRecord{recordId=1784047570933-0, kvMap={eventType=TransferenciaCreada, eventId=evt-001, transferId=tr-987, amount=150000, from=cta-101, to=cta-202, createdAt=2026-07-14T11:46:11.364238600, currency=COP}}
+MapBackedRecord{recordId=1784047692169-0, kvMap={amount=150000, transferId=tr-987, eventId=evt-001, eventType=TransferenciaCreada, currency=COP, createdAt=2026-07-14T11:48:12.486656, to=cta-202, from=cta-101}}
